@@ -1,0 +1,6 @@
+{
+  "name": "SURINAME: THE UNBOXING",
+  "description": "Bir qutu. Bir ölkə. Min mədəniyyət. Surinamın multikulturalizmi haqqında interaktiv 3D mədəni kəşf təcrübəsi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

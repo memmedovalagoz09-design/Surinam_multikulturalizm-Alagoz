@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #0b1610;
+    color: #f5efe6;
+  }
+}
+
+.museum-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.museum-scroll::-webkit-scrollbar-track {
+  background: rgba(20, 32, 24, 0.08);
+}
+
+.museum-scroll::-webkit-scrollbar-thumb {
+  background: rgba(120, 92, 48, 0.35);
+  border-radius: 3px;
+}
+
+.museum-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 92, 48, 0.55);
+}
+
+.card-flip-perspective {
+  perspective: 1200px;
+}
+
+.card-flip-inner {
+  transform-style: preserve-3d;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-flip-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.card-flip-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card-flip-back {
+  transform: rotateY(180deg);
+}
